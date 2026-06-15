@@ -1,0 +1,270 @@
+{
+  "timestamp": "2026-06-11T11:20:33.538Z",
+  "totalLeadsInDb": 8195,
+  "operators": [
+    {
+      "id": "4qtPuGBB7rQQ2ghE8zxYvHsgZs23",
+      "name": "Asila Jabborova",
+      "role": "operator"
+    },
+    {
+      "id": "AUG3Izc2KJemwy5vaBBS1UNnrRt1",
+      "name": "Alfredo"
+    },
+    {
+      "id": "AZZrCJR6RHTNpYmPBWbo3Dj39VR2",
+      "name": "Dilnoza Khamrayeva",
+      "role": "operator"
+    },
+    {
+      "id": "CWOIO0CaQFfLD7cGHGVVgQxFPuZ2",
+      "name": "Asqarjon Qudratov",
+      "role": "operator"
+    },
+    {
+      "id": "D35L5wglf6VqmxPjhujCN0GMhqm2",
+      "name": "Ruhshonahon Muzaffarova",
+      "role": "operator",
+      "businessId": "shahrisabz"
+    },
+    {
+      "id": "DUeBZS5ilHVAbIuuA9PXzsAJ76C2",
+      "name": "Sirojiddin",
+      "role": "manager",
+      "businessId": "shahrisabz"
+    },
+    {
+      "id": "L7CAot5tK2hfrlX9VBnb6Mc0BWz2",
+      "name": "Dilnoza Khamrayeva",
+      "role": "operator"
+    },
+    {
+      "id": "MhvX45hYxudP71UjuOseV5RuTLX2",
+      "name": "Nigina Ishpulatova",
+      "role": "manager"
+    },
+    {
+      "id": "UtPomkfzSnMNF6aJNXC0d0Js1dq1",
+      "name": "Munisa Elboboyeva",
+      "role": "manager",
+      "businessId": "shahrisabz"
+    },
+    {
+      "id": "YGN97YAsPMgY35XxSsWXeRoTQQg1",
+      "name": "Timur Pulatov",
+      "role": "operator"
+    },
+    {
+      "id": "a79FytkG2ENghJyC5RHiYycIYD43",
+      "name": "Nozima Muxtorova",
+      "role": "operator",
+      "businessId": "shahrisabz"
+    },
+    {
+      "id": "wlLNHAccKbPGDd9jdzesiroFvbi2",
+      "name": "Ruxshona Ruxshona",
+      "role": "operator"
+    },
+    {
+      "id": "zk66t2gCFtgTexgRD6uHC6Cw7G82",
+      "name": "Sevinch",
+      "role": "operator",
+      "businessId": "shahrisabz"
+    }
+  ],
+  "users": [
+    {
+      "id": "4qtPuGBB7rQQ2ghE8zxYvHsgZs23",
+      "fullName": "Asila Jabborova",
+      "role": "operator"
+    },
+    {
+      "id": "AUG3Izc2KJemwy5vaBBS1UNnrRt1",
+      "fullName": "Alfredo",
+      "role": "operator"
+    },
+    {
+      "id": "AZZrCJR6RHTNpYmPBWbo3Dj39VR2",
+      "fullName": "Dilnoza Khamrayeva",
+      "role": "operator"
+    },
+    {
+      "id": "CWOIO0CaQFfLD7cGHGVVgQxFPuZ2",
+      "fullName": "Asqarjon Qudratov",
+      "role": "operator"
+    },
+    {
+      "id": "D35L5wglf6VqmxPjhujCN0GMhqm2",
+      "fullName": "Ruhshonahon Muzaffarova",
+      "role": "operator",
+      "businessId": "shahrisabz"
+    },
+    {
+      "id": "DUeBZS5ilHVAbIuuA9PXzsAJ76C2",
+      "fullName": "Sirojiddin",
+      "role": "manager",
+      "businessId": "shahrisabz"
+    },
+    {
+      "id": "L7CAot5tK2hfrlX9VBnb6Mc0BWz2",
+      "fullName": "Dilnoza Khamrayeva",
+      "role": "operator"
+    },
+    {
+      "id": "MhvX45hYxudP71UjuOseV5RuTLX2",
+      "fullName": "Nigina Ishpulatova",
+      "role": "manager"
+    },
+    {
+      "id": "UtPomkfzSnMNF6aJNXC0d0Js1dq1",
+      "fullName": "Munisa Elboboyeva",
+      "role": "manager",
+      "businessId": "shahrisabz"
+    },
+    {
+      "id": "YGN97YAsPMgY35XxSsWXeRoTQQg1",
+      "fullName": "Timur Pulatov",
+      "role": "operator"
+    },
+    {
+      "id": "a79FytkG2ENghJyC5RHiYycIYD43",
+      "fullName": "Nozima Muxtorova",
+      "role": "operator",
+      "businessId": "shahrisabz"
+    },
+    {
+      "id": "qT6u2JiWLsggwE1W6PknyyuLRzu1",
+      "fullName": "Timur Pulatov",
+      "role": "admin"
+    },
+    {
+      "id": "wlLNHAccKbPGDd9jdzesiroFvbi2",
+      "fullName": "Ruxshona Bobomurodova",
+      "role": "operator"
+    },
+    {
+      "id": "zk66t2gCFtgTexgRD6uHC6Cw7G82",
+      "fullName": "Sevinch",
+      "role": "operator",
+      "businessId": "shahrisabz"
+    }
+  ],
+  "sevinchUser": {
+    "id": "zk66t2gCFtgTexgRD6uHC6Cw7G82",
+    "address": "Shahrisabz",
+    "age": "20",
+    "isComplete": true,
+    "businessId": "shahrisabz",
+    "fullName": "Sevinch",
+    "phone": "874390030",
+    "role": "operator"
+  },
+  "sevinchOp": {
+    "id": "zk66t2gCFtgTexgRD6uHC6Cw7G82",
+    "phone": "874390030",
+    "wonLeads": 6,
+    "role": "operator",
+    "businessId": "shahrisabz",
+    "name": "Sevinch",
+    "activeLeads": 379,
+    "age": "20",
+    "address": "Shahrisabz"
+  },
+  "dilnozaLeads": {
+    "byIdCount": 94,
+    "byNameCount": 93,
+    "statusBreakdown": {
+      "won": 53,
+      "dtm_followup": 16,
+      "9-sinflar": 5,
+      "lost": 18,
+      "keraksiz": 1
+    }
+  },
+  "asqarLeads": {
+    "byIdCount": 35,
+    "byNameCount": 34,
+    "statusBreakdown": {
+      "won": 9,
+      "lost": 10,
+      "dtm_followup": 14,
+      "9-sinflar": 1
+    }
+  },
+  "sevinchLeads": {
+    "byIdCount": 580,
+    "byNameCount": 580,
+    "statusBreakdown": {
+      "negotiating": 167,
+      "unanswered": 109,
+      "new": 18,
+      "boshqa_yonalish": 35,
+      "interview": 43,
+      "keraksiz": 188,
+      "dtm_followup": 14,
+      "won": 5,
+      "lost": 1
+    },
+    "sampleLeads": [
+      {
+        "id": "01m3CqBJRWxekTiyEY1g",
+        "fullName": " NURMAMATOV ABDULLOH",
+        "status": "negotiating",
+        "businessId": "shahrisabz"
+      },
+      {
+        "id": "04HRUn7zoPKXcisJM3c2",
+        "fullName": "hasanova zeboxon ",
+        "status": "negotiating",
+        "businessId": "shahrisabz"
+      },
+      {
+        "id": "0ARlUXEp3UYJPqM9Xf37",
+        "fullName": "Madinichkaam_99",
+        "status": "unanswered",
+        "businessId": "shahrisabz"
+      },
+      {
+        "id": "0Iy60Da5FQ6UWRR1rRSj",
+        "fullName": "Пулатова нигора",
+        "status": "negotiating",
+        "businessId": "shahrisabz"
+      },
+      {
+        "id": "0IyFn7I2ruhzcf0kaBw7",
+        "fullName": "Mirzoulug'ova Matluba Sharifjon qizi ",
+        "status": "new",
+        "businessId": "shahrisabz"
+      },
+      {
+        "id": "0MVmDw45CuNTvTDBnlTQ",
+        "fullName": "TO‘XTAYEVA DILNURA TURSUNMUROD QIZI",
+        "status": "boshqa_yonalish",
+        "businessId": "shahrisabz"
+      },
+      {
+        "id": "0ibXVfdsxNrn11uc1ge2",
+        "fullName": "vohidova Munisa",
+        "status": "negotiating"
+      },
+      {
+        "id": "0uiAvW7wdm6e9R86TWUw",
+        "fullName": "Хуррамова Ситора",
+        "status": "negotiating",
+        "businessId": "shahrisabz"
+      },
+      {
+        "id": "12LinUN02C0c3LhiaCOk",
+        "fullName": "Tamanno Mahmadullayeva",
+        "status": "unanswered",
+        "businessId": "shahrisabz"
+      },
+      {
+        "id": "12wZNs1vwe1LmEfKhIOg",
+        "fullName": "Saydaliyeva  Mehrinoz  Behro'zzoda",
+        "status": "new",
+        "businessId": "shahrisabz"
+      }
+    ]
+  }
+}
